@@ -1,0 +1,315 @@
+body{
+    
+    display: flex;                  
+    justify-content: center;        
+    align-items: center;            
+    height: 100vh;                  
+    margin: 0;  
+    background-color:#f8f9fa;
+    font-family:Arial, Helvetica, sans-serif
+}
+
+.cuadro{
+    height: 145px ;
+    width: 1550px;
+    border: 0px solid;
+    background-color:#00b894;
+    position: absolute;
+    top:0px;
+    left:-100px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+    font-size: 30px;
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+    
+}
+.Boton1{
+    align-items: center;
+    text-align: center;
+    font-size: 15px;
+    display: inline-block;
+    padding: 7px 10px;
+    background-color: rgb(0, 140, 255);
+    color: white;
+    text-decoration: none;
+    border-radius: 10px;
+    transition: background-color 0.3s ease;
+    position: absolute;
+    top:103px ;
+    left:500px ;
+
+}
+.Boton2{
+    align-items: center;
+    text-align: center;
+    font-size: 15px;
+    display: inline-block;
+    padding: 7px 10px;
+    background-color: rgb(0, 140, 255);
+    color: white;
+    text-decoration: none;
+    border-radius: 10px;
+    transition: background-color 0.3s ease;
+    position: absolute;
+    top:103px ;
+    left:630px ;
+
+}
+.Boton3{
+    text-align: center;
+    font-size: 15px;
+    display: inline-block;
+    padding: 7px 10px;
+    background-color: rgb(0, 140, 255);
+    color: white;
+    text-decoration: none;
+    border-radius: 10px;
+    transition: background-color 0.3s ease;
+    position: absolute;
+    top:103px ;
+    left:750px ;
+
+}
+.uno{
+    max-width: 800px;
+    margin: 0 auto;       
+    line-height: 1.6;      
+    text-align: justify;
+    color: black;
+    position: absolute;
+    top:150px ;
+    left:250px ;
+    font-family:fantasy
+
+}
+.dos{
+    max-width: 1000px;
+    margin: 0 auto;       
+    line-height: 1.6;      
+    text-align: justify;
+    margin-top: 10px;
+    color: black;
+    position: absolute;
+    top:200px ;
+    left:250px ;
+    
+}
+.tres{
+    max-width: 1000px;
+    margin: 0 auto;       
+    line-height: 1.6;      
+    text-align: justify;
+    margin-top: 10px;
+    color: black;
+    position: absolute;
+    top:300px ;
+    left:250px ;
+    font-family:fantasy
+    
+
+}
+.cuatro{
+    max-width: 1000px;
+    margin: 0 auto;       
+    line-height: 1.6;      
+    text-align: justify;
+    margin-top: 10px;
+    color: black;
+    position: absolute;
+    top:350px ;
+    left:250px ;
+    
+}
+.cinco{
+    text-align: center;
+    font-size: 28px;
+    color: #222;
+    margin-top: 100px;
+    margin-bottom: 20px;
+    max-width: 1000px;
+    margin: 0 auto;       
+    line-height: 1.6;      
+    text-align: justify;
+    color: black;
+    position: absolute;
+    top:450px ;
+    left:250px ;
+    font-family:fantasy
+    
+
+}
+.nombre{
+    width: 100%;
+    padding: 10px 12px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 15px;
+    outline: none;
+    transition: border-color 0.3s ease, box-shadow 0.3s ease;
+    position: static;
+    max-width: 1000px;
+    margin: 0 auto;       
+    line-height: 1.6;      
+    text-align: justify;
+    margin-top: 10px;
+    color: black;
+    position: absolute;
+    top:530px ;
+    left:250px ;
+
+}
+.email{
+    width: 100%;
+    padding: 10px 12px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 15px;
+    outline: none;
+    transition: border-color 0.3s ease, box-shadow 0.3s ease;
+    position: static;
+    max-width: 1000px;
+    margin: 0 auto;       
+    line-height: 1.6;      
+    text-align: justify;
+    margin-top: 10px;
+    color: black;
+    position: absolute;
+    top:620px ;
+    left:250px ;
+    
+}
+.submit{
+    background-color: #007bff;
+    color: white;
+    font-size: 16px;
+    font-weight: bold;
+    padding: 10px 15px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    align-self: flex-start;
+    position: static;
+    max-width: 1000px;
+    margin: 0 auto;       
+    line-height: 1.6;      
+    text-align: justify;
+    margin-top: 10px;
+    color: black;
+    position: absolute;
+    top:850px ;
+    left:250px ;
+    
+}
+.nombre1{
+    font-weight: bold;
+    color: #333;
+    margin-bottom: 5px;
+    position: static;
+    max-width: 1000px;
+    margin: 0 auto;       
+    line-height: 1.6;      
+    text-align: justify;
+    margin-top: 10px;
+    position: absolute;
+    top:500px ;
+    left:250px ;
+    
+}
+.mensaje1{
+    font-weight: bold;
+    color: #333;
+    margin-bottom: 5px;
+    position: static;
+    max-width: 1000px;
+    margin: 0 auto;       
+    line-height: 1.6;      
+    text-align: justify;
+    margin-top: 10px;
+    position: absolute;
+    top:690px ;
+    left:250px ;
+    
+}
+.email1{
+    font-weight: bold;
+    color: #333;
+    margin-bottom: 5px;
+    position: static;
+    max-width: 1000px;
+    margin: 0 auto;       
+    line-height: 1.6;      
+    text-align: justify;
+    margin-top: 10px;
+    position: absolute;
+    top:590px ;
+    left:250px ;
+    
+}
+.mensaje{
+    width: 100%;
+    padding: 10px 12px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 15px;
+    outline: none;
+    transition: border-color 0.3s ease, box-shadow 0.3s ease;
+    position: static;
+    max-width: 1000px;
+    margin: 0 auto;       
+    line-height: 1.6;      
+    text-align: justify;
+    margin-top: 10px;
+    color: black;
+    position: absolute;
+    top:720px ;
+    left:250px ;
+
+}
+
+
+.imagen{
+    text-align: center;
+    width: 200px ; 
+    height: 190px;
+    border:1px solid ; 
+    border-radius:50%; 
+    margin-top: 10px;
+    position: absolute;
+    top:150px ;
+    left:10px ;
+}
+.pie {
+  width: 100%;
+  background-color: #00b894;
+  color: white;
+  text-align: center;
+  padding: 15px 0;
+  font-size: 16px;
+  margin-top: 80px; /* separa el footer del contenido */
+  box-shadow: 0 -2px 8px rgba(0, 0, 0, 0.1);
+  letter-spacing: 0.5px;
+}
+
+.pie p {
+  margin: 0;
+  font-weight: 500;
+}
+footer {
+  position: relative;
+  top: 800px; /* ajusta este valor según lo largo que sea tu sección Contactame */
+  width: 100%;
+  background-color: gray;
+  color: white;
+  text-align: center;
+  padding: 15px 0;
+  font-size: 16px;
+  box-shadow: 0 -2px 8px rgba(0, 0, 0, 0.1);
+}
+
+footer p {
+  margin: 0;
+  font-weight: 500;
+}
